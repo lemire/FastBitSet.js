@@ -11,6 +11,8 @@ dynamic, and has functions to minimize the memory usage. It should be supported 
 browsers and JavaScript engines.  It is ideal for maintaining sets of integers when performance matters.
 
 For high-performance and low-memory usage, consider the even better [roaring](https://www.npmjs.com/package/roaring) library: it should surpass both FastBitSet for a wide range of tasks in Node.js.
+There is also [jsroaring](https://github.com/RoaringBitmap/jsroaring), in pure JavaScript. With jsroaring, you can convert quickly:
+`RoaringBitmap32.fromWords(bitset.words)` and `FastBitSet.fromWords(bitmap.toWords())`.
 
 License: Apache License 2.0
 
